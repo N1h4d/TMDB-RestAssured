@@ -8,7 +8,7 @@ Repository-ni IntelliJ IDEA üzərindən klonlamaq üçün aşağıdakı addıml
  2. New Project → From Version Control seçin 
  3. Repository URL-ni daxil edin:
 
-https://github.com/<sənin-username>/ST-RESTASSURED.git
+https://github.com/N1h4d/TMDB-RestAssured.git
 
  4. Clone düyməsini basın
  
